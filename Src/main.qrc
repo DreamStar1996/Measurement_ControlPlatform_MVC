@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/AVIC.png</file>
+        <file>image/AVIC-Logo.jpg</file>
+        <file>image/AVIC.ico</file>
+        <file>image/Blue_Led.png</file>
+        <file>image/Green_Led.png</file>
+        <file>image/Grey_Led.png</file>
+        <file>image/Orange_Led.png</file>
+        <file>image/Red_Led.png</file>
+        <file>Font/ElaAwesome.ttf</file>
+    </qresource>
+</RCC>
